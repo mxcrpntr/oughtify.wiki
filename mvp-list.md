@@ -9,3 +9,4 @@ Welcome to Oughtify's MVP List
 * Follow/be followed by other users
 * Search functionality
 * Add podcasts, lyrics, etc.
+* Production README
