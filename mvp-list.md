@@ -35,13 +35,13 @@ Welcome to Oughtify's MVP List
 ### July 28
 * focus on getting follows of artists and users to work
 ### July 29 (weekend)
-* pinpoint styling of logo, text, images, etc.
+* pinpoint styling of logo, text, images, etc., add to seed data
 ### July 30 (weekend)
 * continue work on styling
 ### July 31
-* add podcasts to schema
+* work to make functional for phones + add podcasts to schema
 ### August 1
-* add lyrics
+* add podcasts, and/or lyrics
 ### August 2
 * add lyrics, work on production README
 ### August 3
