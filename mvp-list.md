@@ -14,16 +14,35 @@ Welcome to Oughtify's MVP List
 ## Schedule
 
 ### July 20
+* create backend tables, dependencies, validations, routes
+* create frontend routes
+* work on CSS until satified with sample splash page
+* start hosting
 ### July 21
-### July 22
-### July 23
+* get Auth, login, account creation, demo login going
+### July 22 (weekend)
+* work on CSS (get colors, sizing, display all in good order)
+### July 23 (weekend)
+* gather seed data (things that ought to be on Spotify)
 ### July 24
+* focus on getting player to play a song/queue
 ### July 25
+* focus on getting player to play a song/queue
 ### July 26
+* focus on getting likes to work
 ### July 27
+* focus on getting playlist creation to work
 ### July 28
-### July 29
-### July 30
+* focus on getting follows of artists and users to work
+### July 29 (weekend)
+* pinpoint styling of logo, text, images, etc.
+### July 30 (weekend)
+* continue work on styling
 ### July 31
+* add podcasts to schema
 ### August 1
+* add lyrics
 ### August 2
+* add lyrics, work on production README
+### August 3
+* present Oughtify to class
