@@ -7,7 +7,7 @@ namespace :api do
    resources :artists, only: [:index,:show]
    resources :albums, only: [:index,:show]
    resources :songs, only: [:index,:show]
-   resources :playlists, only: [:index,:show]
+   resources :playlists, only: [:create,:index,:show,:update,:destroy]
    resource :libraries, only: [:show]
 end
 ```
@@ -36,5 +36,9 @@ end
 ### ```playlists```
 * ```GET /api/playlists``` - returns relevant playlists (filtered by data/params)
 * ```GET /api/playlists/:id``` - returns playlist
+* ```POST /api/playlists/``` - creates playlist
+* ```PUT/PATCH /api/playlists/:id``` - updates playlist
+* ```DELETE /api/playlists/:id``` - removes playlist
+
 ### ```libraries```
 * ```GET /api/library``` - returns library (for current user)
