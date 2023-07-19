@@ -8,6 +8,8 @@ namespace :api do
    resources :albums, only: [:index,:show]
    resources :songs, only: [:index,:show]
    resources :playlists, only: [:create,:index,:show,:update,:destroy]
+   resources :likes, only: [:create,:index,:destroy]
+   resources :follows, only: [:create,:index,:destroy]
    resource :libraries, only: [:show]
 end
 ```
@@ -39,6 +41,14 @@ end
 * ```POST /api/playlists/``` - creates playlist
 * ```PUT/PATCH /api/playlists/:id``` - updates playlist
 * ```DELETE /api/playlists/:id``` - removes playlist
+### ```likes```
+* ```GET /api/likes``` - returns relevant likes (filtered by data/params)
+* ```POST /api/likes/``` - creates likes
+* ```DELETE /api/likes/:id``` - removes likes
+### ```follows```
+* ```GET /api/follows``` - returns relevant follows (filtered by data/params)
+* ```POST /api/follows/``` - creates follow
+* ```DELETE /api/follows/:id``` - removes follow
 
 ### ```libraries```
 * ```GET /api/library``` - returns library (for current user)
