@@ -19,6 +19,8 @@
   * ```ProfileComponent```
   * ```PlaylistIndex```
     * ```PlaylistIndexItem```
+  * ```FollowIndex```
+    * ```FollowIndexItem```
 * ```/artists/:artistId```
   * ```ArtistShow```
 * ```/albums/:albumId```
