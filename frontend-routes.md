@@ -1,0 +1,35 @@
+## Front-end Routes
+
+* ```/```
+  * ```Splash```
+* ```/login```
+  * ```SessionForm```
+* ```/signup```
+  * ```SessionForm```
+* ```/feed```
+  * ```ArtistIndex```
+    * ```ArtistIndexItem```
+  * ```AlbumIndex```
+    * ```AlbumIndexItem```
+  * ```SongIndex```
+    * ```SongIndexItem```
+  * ```PlaylistIndex```
+    * ```PlaylistIndexItem```
+* ```/users/:userId```
+  * ```ProfileComponent```
+  * ```PlaylistIndex```
+    * ```PlaylistIndexItem```
+* ```/artists/:artistId```
+  * ```ArtistShow```
+* ```/albums/:albumId```
+  * ```AlbumShow```
+* ```/songs/:songId```
+  * ```SongShow```
+* ```/playlists/:playlistId```
+  * ```PlaylistShow```
+* ```/playlists/new```
+  * ```PlaylistForm```
+* ```/playlist/:playlistId/edit```
+  * ```PlaylistForm```
+* ```/library/```
+  * ```LibraryShow```
