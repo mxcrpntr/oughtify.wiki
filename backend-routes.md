@@ -1,0 +1,40 @@
+## Rails Routes Preview:
+
+```ruby
+namespace :api do
+   resources :users, only: [:create,:show,:update,:destroy]
+   resource :sessions, only: [:create,:show,:destroy]
+   resources :artists, only: [:index,:show]
+   resources :albums, only: [:index,:show]
+   resources :songs, only: [:index,:show]
+   resources :playlists, only: [:index,:show]
+   resources :likes
+   resource :libraries, only: [:show]
+end
+```
+
+
+## HTML Routes
+```
+### users
+* GET /api/users - returns all users (to be filtered)
+* GET /api/users/:id - returns one user's information
+* POST /api/users - sign up
+* PUT/PATCH /api/users/:id - updates user info
+* DELETE /api/users/:id - remove user
+### artists
+* GET /api/artists - returns relevant artists (filtered by data/params)
+* GET /api/artists/:id - returns artist
+### albums
+* GET /api/albums - returns relevant albums (filtered by data/params)
+* GET /api/albums/:id - returns album
+### songs
+* GET /api/songs - returns relevant songs (filtered by data/params)
+* GET /api/songs/:id - returns song
+### playlists
+* GET /api/playlists - returns relevant playlists (filtered by data/params)
+* GET /api/playlists/:id - returns playlist
+### libraries
+* GET /api/library - returns library (for current user)
+
+```
