@@ -1,6 +1,6 @@
 Welcome to Oughtify's database schema page
 
-## Users Table
+##  `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,8 +11,12 @@ Welcome to Oughtify's database schema page
 | session_token   | string    | not null, unique, indexed |
 | birth_date      | date      | not null                  |
 
+- `has_many playlists`
+- `has_many likes`
+- `has_many follows`
 
-### Bonuses
+
+### bonuses
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -21,7 +25,7 @@ Welcome to Oughtify's database schema page
 | plan_type       | string    | not null                  |
 | image_url       | string    |                           |
 
-## Artists Table
+## `artists`
 
 | column name       | data type | details                  |
 |-------------------|-----------|--------------------------|
@@ -29,7 +33,10 @@ Welcome to Oughtify's database schema page
 | name              | string    | not null, indexed        |
 | bio               | text      |                          |
 
-### Bonuses
+- `has_many albums`
+- `has_many songs through albums`
+
+### bonuses
 
 | column name       | data type | details                  |
 |-------------------|-----------|--------------------------|
@@ -41,7 +48,7 @@ Welcome to Oughtify's database schema page
 
 
 
-## Albums Table
+## `albums`
 
 | column name   | data type | details                             |
 |---------------|-----------|-------------------------------------|
@@ -51,7 +58,10 @@ Welcome to Oughtify's database schema page
 | year          | integer   | not null                            |
 | date          | date      | not null, default Jan 1, #year      |
 
-### Bonuses
+- `belongs_to artist`
+- `has_many songs`
+
+### bonuses
 
 | column name   | data type | details                             |
 |---------------|-----------|-------------------------------------|
@@ -61,7 +71,7 @@ Welcome to Oughtify's database schema page
 | is_lp         | boolean   | not null, default true              |
 | is_compilation| boolean   | not null, default false             |
 
-## Songs Table
+## `songs`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -72,13 +82,15 @@ Welcome to Oughtify's database schema page
 | plays         | integer   | not null              |
 | number        | integer   | not null              |
 
-### Bonus
+- `belongs_to album`
+
+### bonus
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | extra_artists | array     | not null, default []  |
 
-## Playlists Table
+## `playlists`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -88,7 +100,10 @@ Welcome to Oughtify's database schema page
 | length        | integer   | not null              |
 | public        | boolean   | not null, default true|
 
-### Bonuses
+- `belongs_to user`
+- `has_many songs through playlist_songs`
+
+### bonuses
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -97,8 +112,16 @@ Welcome to Oughtify's database schema page
 | image_url     | string    | not null              |
 | color         | string    | not null              |
 
+## `playlist_songs`
 
-## Likes Table
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | primary key           |
+| playlist_id   | integer   | foreign key           |
+| song_id       | integer   | foreign key           |
+
+
+## `likes`
 
 | column name   | data type | details                |
 |---------------|-----------|------------------------|
@@ -107,7 +130,9 @@ Welcome to Oughtify's database schema page
 | likeable_id   | integer   | polymorphic foreign key|
 | likeable_type | string    | polymorphic descriptor |
 
-## Follows Table
+- `belongs_to liker` (`user`)
+
+## `follows`
 
 | column name       | data type | details                |
 |-------------------|-----------|------------------------|
@@ -115,4 +140,6 @@ Welcome to Oughtify's database schema page
 | follower_id       | integer   | foreign key, not null  |
 | followable_id     | integer   | polymorphic foreign key|
 | followable_type   | string    | polymorphic descriptor |
+
+- `belongs_to follower` (`user`)
 
