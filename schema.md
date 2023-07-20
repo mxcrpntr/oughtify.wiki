@@ -35,6 +35,7 @@ Welcome to Oughtify's database schema page
 
 - `has_many albums`
 - `has_many songs through albums`
+- index on `name`
 
 ### bonuses
 
@@ -60,6 +61,7 @@ Welcome to Oughtify's database schema page
 
 - `belongs_to artist`
 - `has_many songs`
+- unique index on `artist_id`
 
 ### bonuses
 
@@ -83,6 +85,7 @@ Welcome to Oughtify's database schema page
 | number        | integer   | not null              |
 
 - `belongs_to album`
+- unique index on `album_id`
 
 ### bonus
 
@@ -102,6 +105,7 @@ Welcome to Oughtify's database schema page
 
 - `belongs_to user`
 - `has_many songs through playlist_songs`
+- unique index on `user_id`
 
 ### bonuses
 
@@ -119,6 +123,9 @@ Welcome to Oughtify's database schema page
 | id            | integer   | primary key           |
 | playlist_id   | integer   | foreign key           |
 | song_id       | integer   | foreign key           |
+
+
+- unique index on `[playlist_id,song_id]`
 
 
 ## `likes`
