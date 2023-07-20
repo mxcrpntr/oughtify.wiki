@@ -1,11 +1,17 @@
 Welcome to Oughtify's MVP List
 
+## Description
+Oughtify is a full-stack Spotify clone featuring music that ought to be on Spotify.
+
 ## MVP List of Features
 * Hosting on Render (?)*
 * New account creation, login and guest/demo login
 * Play songs/albums
 * Like songs/albums
 * Create/edit/delete playlists
+* Search functionality
+
+## Bonus Features
 * Follow/be followed by other users
 * Search functionality
 * Add podcasts, lyrics, etc.
