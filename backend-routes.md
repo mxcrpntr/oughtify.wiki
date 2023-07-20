@@ -8,7 +8,7 @@
 ```ruby
 namespace :api do
    resources :users, only: [:create,:show,:update,:destroy]
-   resource :sessions, only: [:create,:show,:destroy]
+   resource :session, only: [:create,:show,:destroy]
    resources :artists, only: [:index,:show]
    resources :albums, only: [:index,:show]
    resources :songs, only: [:index,:show]
@@ -26,22 +26,17 @@ end
 * ```GET /api/users/:id``` - returns one user's information
 * ```POST /api/users``` - sign up
 * ```PUT/PATCH /api/users/:id``` - updates user info
-* ```DELETE /api/users/:id``` - remove user
-### ```sessions```
+### ```session```
 * ```GET /api/session``` - returns session info
 * ```POST /api/session``` - log in
 * ```DELETE /api/session``` - log out
 ### ```artists```
-* ```GET /api/artists``` - returns relevant artists (filtered by data/params)
 * ```GET /api/artists/:id``` - returns artist
 ### ```albums```
-* ```GET /api/albums``` - returns relevant albums (filtered by data/params)
 * ```GET /api/albums/:id``` - returns album
 ### ```songs```
-* ```GET /api/songs``` - returns relevant songs (filtered by data/params)
 * ```GET /api/songs/:id``` - returns song
 ### ```playlists```
-* ```GET /api/playlists``` - returns relevant playlists (filtered by data/params)
 * ```GET /api/playlists/:id``` - returns playlist
 * ```POST /api/playlists/``` - creates playlist
 * ```PUT/PATCH /api/playlists/:id``` - updates playlist
