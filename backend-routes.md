@@ -15,7 +15,6 @@ namespace :api do
    resources :playlists, only: [:create,:index,:show,:update,:destroy]
    resources :likes, only: [:create,:index,:destroy]
    resources :follows, only: [:create,:index,:destroy]
-   resource :libraries, only: [:show]
 end
 ```
 
