@@ -25,13 +25,5 @@
   * ```ArtistShow```
 * ```/albums/:albumId```
   * ```AlbumShow```
-* ```/songs/:songId```
-  * ```SongShow```
 * ```/playlists/:playlistId```
   * ```PlaylistShow```
-* ```/playlists/new```
-  * ```PlaylistForm```
-* ```/playlist/:playlistId/edit```
-  * ```PlaylistForm```
-* ```/library/```
-  * ```LibraryShow```
