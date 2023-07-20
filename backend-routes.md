@@ -1,3 +1,8 @@
+## HTML
+
+- `GET / StaticPagesController#frontend_index`
+
+
 ## Rails Routes Preview:
 
 ```ruby
