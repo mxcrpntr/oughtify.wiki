@@ -38,7 +38,7 @@
 		playlists: {
                       1 : {
                             id: 1,
-                            title: Favorite Neil Young Songs,
+                            title: "Favorite Neil Young Songs",
                             userId: 1,
                             likes: 666,
                             songs: 20,
