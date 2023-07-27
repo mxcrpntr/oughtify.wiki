@@ -4,7 +4,7 @@ Welcome to the oughtify wiki!
 
 [Oughtify Render]()
 
-* [MVP List](mvp-list)
+* [Feature List](feature-list)
 * [Database Schema](schema)
 * [Sample State](sample-state)
 * [Frontend Routes and Components](frontend-routes)
